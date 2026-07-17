@@ -1,0 +1,133 @@
+/* Tabs switcher for plans */
+.plans-toggle-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.plans-toggle-wrapper {
+  background-color: var(--color-bg-light-muted);
+  padding: 6px;
+  border-radius: 30px;
+  display: flex;
+  gap: 5px;
+  border: 1px solid rgba(33, 38, 5, 0.05);
+}
+
+.plans-toggle-btn {
+  background: none;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 24px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--color-dark-muted);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.plans-toggle-btn.active {
+  background-color: var(--color-dark);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Updated pricing grid for 4 items */
+.pricing-grid-four {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  align-items: stretch;
+  margin-top: 20px;
+}
+
+@media (max-width: 1200px) {
+  .pricing-grid-four {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-grid-four {
+    grid-template-columns: 100%;
+    max-width: 420px;
+    margin: 20px auto 0;
+  }
+}
+
+/* Custom details for "Sob Consulta" lock design */
+.price-lock-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0;
+  color: var(--color-dark);
+}
+
+.price-lock-title {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--color-dark);
+  margin-top: 8px;
+  margin-bottom: 2px;
+}
+
+.price-lock-subtitle {
+  font-size: 0.8rem;
+  color: #666;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Contract loyalty discounts info card */
+.loyalty-discount-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(33, 38, 5, 0.08);
+  border-radius: var(--border-radius-md);
+  padding: 30px;
+  margin-top: 50px;
+  box-shadow: var(--shadow-sm);
+}
+
+.loyalty-discount-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr 0.9fr;
+  gap: 30px;
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  .loyalty-discount-grid {
+    grid-template-columns: 100%;
+    gap: 20px;
+    text-align: center;
+  }
+}
+
+.loyalty-discount-item {
+  background-color: var(--color-bg-light);
+  border: 1px solid rgba(158, 217, 30, 0.2);
+  border-radius: var(--border-radius-sm);
+  padding: 20px;
+  text-align: center;
+  transition: var(--transition-normal);
+}
+
+.loyalty-discount-item:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md), var(--shadow-glow);
+}
+
+.loyalty-discount-percentage {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 4px;
+}
