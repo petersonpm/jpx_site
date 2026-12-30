@@ -218,7 +218,7 @@ export default function ChatbotSimulator() {
         }
       } else if (option.value === 'chamar_wa') {
         addMessage('bot', 'Abrindo o contato do Peterson... 💬');
-        window.open('https://wa.me/5592991154234?text=Olá%20Peterson,%20gostei%20do%20chatbot%20do%20site%20e%20quero%20conhecer%20os%20planos!', '_blank');
+        window.open('https://wa.me/5592992744592?text=Olá%20Peterson,%20gostei%20do%20chatbot%20do%20site%20e%20quero%20conhecer%20os%20planos!', '_blank');
       }
     }, 1000);
   };

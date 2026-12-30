@@ -109,7 +109,7 @@ export default function PlansPage({ onBack }) {
               </div>
 
               <a 
-                href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20desbloquear%20a%20oferta%20do%20plano%20Combo%20Basic!"
+                href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20desbloquear%20a%20oferta%20do%20plano%20Combo%20Basic!"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="btn"
@@ -199,7 +199,7 @@ export default function PlansPage({ onBack }) {
               </div>
 
               <a 
-                href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20desbloquear%20a%20oferta%20do%20plano%20Combo%20Start!"
+                href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20desbloquear%20a%20oferta%20do%20plano%20Combo%20Start!"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="btn"
@@ -290,7 +290,7 @@ export default function PlansPage({ onBack }) {
               </div>
 
               <a 
-                href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20desbloquear%20a%20oferta%20do%20plano%20Combo%20Pro!"
+                href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20desbloquear%20a%20oferta%20do%20plano%20Combo%20Pro!"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="btn"
@@ -380,7 +380,7 @@ export default function PlansPage({ onBack }) {
               </div>
 
               <a 
-                href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20desbloquear%20a%20oferta%20do%20plano%20Combo%20Master!"
+                href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20desbloquear%20a%20oferta%20do%20plano%20Combo%20Master!"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="btn"
@@ -421,7 +421,7 @@ export default function PlansPage({ onBack }) {
             </p>
             <div style={{ display: 'flex', gap: '15px', justifyContent: 'center', flexWrap: 'wrap' }}>
               <a 
-                href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20solicitar%20uma%20proposta%20de%20planos%20sob%20medida%20para%20minha%20empresa!"
+                href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20solicitar%20uma%20proposta%20de%20planos%20sob%20medida%20para%20minha%20empresa!"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="btn btn-primary"

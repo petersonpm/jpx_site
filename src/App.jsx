@@ -94,7 +94,7 @@ export default function App() {
               </p>
               <div className="hero-actions">
                 <a 
-                  href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20a%20plataforma%20JPX%20Soluções!" 
+                  href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20a%20plataforma%20JPX%20Soluções!" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="btn btn-primary"
@@ -419,7 +419,7 @@ export default function App() {
                 A Jadi conversa, entende o contexto comercial, responde dúvidas com base em PDFs e agenda reuniões como seu melhor atendente humano.
               </p>
               <a 
-                href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20conhecer%20a%20IA%20Jadi%20da%20JPX%20Soluções!"
+                href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20conhecer%20a%20IA%20Jadi%20da%20JPX%20Soluções!"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary btn-sm"
@@ -444,7 +444,7 @@ export default function App() {
                 </p>
               </div>
               <a 
-                href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20modulo%20CRM%20Kanban!"
+                href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20modulo%20CRM%20Kanban!"
                 target="_blank" 
                 rel="noopener noreferrer"
                 style={{ fontSize: '0.85rem', fontWeight: 'bold', color: 'var(--color-primary-dark)', display: 'flex', alignItems: 'center', gap: '5px' }}
@@ -465,7 +465,7 @@ export default function App() {
                 </p>
               </div>
               <a 
-                href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20modulo%20de%20Campanhas/Marketing!"
+                href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20o%20modulo%20de%20Campanhas/Marketing!"
                 target="_blank" 
                 rel="noopener noreferrer"
                 style={{ fontSize: '0.85rem', fontWeight: 'bold', color: 'var(--color-primary-dark)', display: 'flex', alignItems: 'center', gap: '5px' }}
@@ -486,7 +486,7 @@ export default function App() {
                 </p>
               </div>
               <a 
-                href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20receber%20a%20documentacao%20de%20integracoes!"
+                href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20receber%20a%20documentacao%20de%20integracoes!"
                 target="_blank" 
                 rel="noopener noreferrer"
                 style={{ fontSize: '0.85rem', fontWeight: 'bold', color: 'var(--color-primary-dark)', display: 'flex', alignItems: 'center', gap: '5px' }}
@@ -594,7 +594,7 @@ export default function App() {
             Cadastre-se hoje e comece a atender seus clientes de forma automatizada, profissional e rápida.
           </p>
           <a 
-            href="https://wa.me/5592991154234?text=Olá,%20gostaria%20de%20iniciar%20o%20teste%20da%20plataforma%20JPX%20Soluções!"
+            href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20iniciar%20o%20teste%20da%20plataforma%20JPX%20Soluções!"
             target="_blank" 
             rel="noopener noreferrer" 
             className="btn btn-dark btn-lg pulse-glow"
@@ -635,7 +635,7 @@ export default function App() {
               <ul className="footer-list">
                 <li><a href="#faq" className="footer-link">Dúvidas Frequentes</a></li>
                 <li><a href="https://app.jpxsolucoes.com.br/login.html" target="_blank" rel="noopener noreferrer" className="footer-link">Área do Cliente</a></li>
-                <li><a href="https://wa.me/5592991154234" target="_blank" rel="noopener noreferrer" className="footer-link">Falar com Suporte</a></li>
+                <li><a href="https://wa.me/5592992744592" target="_blank" rel="noopener noreferrer" className="footer-link">Falar com Suporte</a></li>
               </ul>
             </div>
 
@@ -648,7 +648,7 @@ export default function App() {
                 </div>
                 <div className="footer-contact-item">
                   <Phone size={18} className="footer-contact-icon" />
-                  <span>(92) 99115-4234</span>
+                  <span>(92) 99274-4592</span>
                 </div>
                 <div className="footer-contact-item">
                   <FileText size={18} className="footer-contact-icon" />
