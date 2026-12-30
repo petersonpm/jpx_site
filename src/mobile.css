@@ -1,0 +1,537 @@
+/* Ajustes para tablet e celular.
+   Importado por último no App.jsx para prevalecer sobre os estilos de cada componente.
+   Os !important existem apenas onde o JSX define o valor com style inline. */
+
+/* Respiro lateral quando a tela é menor que o container */
+@media (max-width: 1240px) {
+  .hero,
+  .features-banner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/* ---------- Tablet e celular ---------- */
+@media (max-width: 992px) {
+  .navbar.scrolled {
+    /* backdrop-filter prenderia o menu (position: fixed) dentro da barra */
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background-color: #ffffff;
+  }
+
+  .mobile-toggle-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -8px;
+  }
+
+  .mobile-menu {
+    right: 0;
+    width: min(320px, 86vw);
+    height: 100dvh;
+    padding: 88px 24px 32px;
+    overflow-y: auto;
+    background-color: #ffffff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    transform: translateX(100%);
+    visibility: hidden;
+    box-shadow: none;
+    transition: transform 0.3s ease, visibility 0s 0.3s;
+  }
+
+  .mobile-menu.open {
+    transform: translateX(0);
+    visibility: visible;
+    transition: transform 0.3s ease, visibility 0s;
+    box-shadow: 0 0 0 100vmax rgba(19, 23, 2, 0.5);
+  }
+
+  .mobile-links {
+    gap: 0;
+    margin-bottom: 24px;
+  }
+
+  .mobile-link {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--color-bg-light-muted);
+  }
+
+  .mobile-actions .navbar-btn-login {
+    min-height: 48px;
+    border: 2px solid var(--color-dark);
+    border-radius: var(--border-radius-sm);
+    color: var(--color-dark);
+  }
+
+  .hero {
+    min-height: 0;
+    padding-top: 104px;
+  }
+
+  .hero-grid {
+    gap: 32px;
+  }
+
+  .hero-channels {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .robot-moving {
+    max-height: 360px !important;
+  }
+
+  .api-hero-img-container > div {
+    min-height: 0 !important;
+  }
+
+  .api-health-tag {
+    position: static;
+  }
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 768px) {
+  /* Brilho decorativo de 400px: alargava a página além da tela */
+  .glow-blob {
+    display: none;
+  }
+
+  .section {
+    padding: 48px 16px;
+  }
+
+  .section-header,
+  .api-features-intro {
+    margin-bottom: 28px !important;
+  }
+
+  .section-tag {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    padding: 5px 12px;
+  }
+
+  .section-title {
+    font-size: 1.65rem;
+    margin-bottom: 10px;
+    text-wrap: balance;
+  }
+
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .btn {
+    min-height: 44px;
+  }
+
+  /* Início */
+  .hero {
+    padding: 92px 16px 76px;
+  }
+
+  .hero-content {
+    gap: 16px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.9rem, 9vw, 2.6rem);
+    text-wrap: balance;
+  }
+
+  .hero-desc {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    gap: 12px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .robot-moving {
+    max-height: 280px !important;
+  }
+
+  .features-banner {
+    padding: 0 16px;
+  }
+
+  .banner-item {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    column-gap: 14px;
+    row-gap: 6px;
+    align-items: center;
+    padding: 22px 18px;
+  }
+
+  .banner-item.secondary {
+    border-right: none;
+    border-bottom: 1px solid var(--color-bg-light-muted);
+  }
+
+  .banner-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .banner-title {
+    font-size: 1.1rem;
+  }
+
+  .banner-desc {
+    grid-column: 1 / -1;
+  }
+
+  .stats {
+    padding: 40px 16px;
+  }
+
+  .stat-number {
+    font-size: 2.1rem;
+  }
+
+  .stat-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.5px;
+  }
+
+  /* Serviços: ícone à esquerda, texto à direita */
+  .services-grid-wrapper {
+    max-width: none;
+    margin-top: 0;
+    gap: 12px;
+  }
+
+  .services-grid-wrapper .price-card {
+    padding: 18px !important;
+  }
+
+  .services-grid-wrapper .price-card > div {
+    display: grid !important;
+    grid-template-columns: 45px 1fr;
+    column-gap: 14px;
+    row-gap: 4px !important;
+    align-items: center;
+  }
+
+  .services-grid-wrapper .price-card > div > div {
+    grid-row: 1 / 3;
+    align-self: start;
+  }
+
+  .services-grid-wrapper .price-card p {
+    font-size: 0.875rem !important;
+  }
+
+  .services-grid-wrapper .btn {
+    align-self: stretch !important;
+    margin-top: 0 !important;
+    padding: 9px 16px;
+    font-size: 0.875rem;
+  }
+
+  .services-grid-wrapper .btn-secondary {
+    border-width: 1px;
+  }
+
+  /* Funcionalidades */
+  .system-grid-top,
+  .system-grid-bottom {
+    gap: 14px;
+  }
+
+  .system-grid-top {
+    margin-top: 0;
+    margin-bottom: 14px;
+  }
+
+  .dark-feature-card,
+  .ia-card,
+  .glass-card {
+    padding: 24px 20px;
+  }
+
+  .dark-feature-card {
+    gap: 20px;
+  }
+
+  .dark-feature-card h3 {
+    font-size: 1.5rem !important;
+  }
+
+  .dark-feature-visual {
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 0;
+  }
+
+  .agent-badge {
+    width: 100%;
+    transform: none !important;
+  }
+
+  .ia-card {
+    gap: 14px;
+  }
+
+  .glass-card a:not(.btn) {
+    min-height: 32px;
+  }
+
+  /* Integrações */
+  .integrations-grid {
+    gap: 12px;
+  }
+
+  .integration-card {
+    display: grid;
+    grid-template-columns: 46px 1fr;
+    column-gap: 14px;
+    row-gap: 10px;
+    align-items: center;
+    align-content: start;
+    padding: 18px;
+  }
+
+  .integration-icon-wrapper {
+    width: 46px;
+    height: 46px;
+  }
+
+  .integration-desc {
+    grid-column: 1 / -1;
+  }
+
+  /* Depoimentos e dúvidas */
+  .testimonials-grid {
+    max-width: none;
+    margin-top: 0;
+    gap: 12px;
+  }
+
+  .testimonial-card {
+    padding: 20px;
+    gap: 14px;
+  }
+
+  .faq-accordion {
+    gap: 10px;
+  }
+
+  .faq-question {
+    gap: 12px;
+    padding: 16px;
+    font-size: 0.95rem;
+  }
+
+  .faq-icon {
+    flex-shrink: 0;
+  }
+
+  .faq-item.open .faq-answer-wrapper {
+    max-height: 600px;
+  }
+
+  .faq-answer {
+    padding: 14px 16px 18px;
+  }
+
+  .cta-banner {
+    padding: 48px 20px;
+  }
+
+  .cta-title {
+    font-size: 1.7rem;
+    text-wrap: balance;
+  }
+
+  .cta-desc {
+    color: var(--color-dark);
+    font-size: 1rem;
+    margin-bottom: 22px;
+  }
+
+  /* Rodapé */
+  .footer {
+    padding: 44px 20px 24px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 20px;
+    margin-bottom: 28px;
+  }
+
+  .footer-col:first-child,
+  .footer-col:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .footer-col {
+    gap: 10px;
+  }
+
+  .footer-col-title {
+    font-size: 0.85rem;
+  }
+
+  ul.footer-list {
+    gap: 0;
+  }
+
+  .footer-link {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+  }
+
+  .footer-bottom {
+    padding-top: 20px;
+    gap: 8px;
+  }
+
+  /* Planos */
+  .plans-page {
+    padding-top: 70px !important;
+  }
+
+  .plans-page > .section {
+    padding: 32px 16px 48px !important;
+  }
+
+  .pricing-grid-four {
+    max-width: none;
+    margin-top: 0;
+  }
+
+  .pricing-grid-four .price-card {
+    padding: 24px 18px;
+  }
+
+  .price-header {
+    padding-bottom: 14px;
+    margin-bottom: 8px;
+  }
+
+  .plans-page > .section > .container > .glass-card {
+    padding: 28px 20px !important;
+  }
+
+  .plans-page > .section > .container > .glass-card h3 {
+    font-size: 1.4rem !important;
+  }
+
+  .plans-page > .section > .container > .glass-card .btn {
+    width: 100%;
+  }
+
+  /* API Oficial */
+  .api-oficial-page {
+    padding-top: 80px;
+  }
+
+  .api-hero {
+    padding: 76px 16px 44px; /* espaço para a barra "Voltar" fixa */
+  }
+
+  .api-hero-grid {
+    gap: 28px;
+  }
+
+  .api-hero-title {
+    font-size: clamp(1.8rem, 8.5vw, 2.4rem);
+    text-wrap: balance;
+  }
+
+  .api-hero-desc {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .api-hero-img-container > div {
+    padding: 28px 18px !important;
+  }
+
+  .api-features-grid,
+  .api-rules-grid,
+  .calls-cards-grid {
+    gap: 12px;
+  }
+
+  .api-rules-grid,
+  .calls-cards-grid {
+    margin-top: 0;
+  }
+
+  .api-feature-card {
+    grid-template-columns: 44px 1fr;
+    gap: 14px;
+    padding: 20px 18px;
+    text-align: left;
+  }
+
+  .api-feature-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    margin: 0;
+  }
+
+  .api-feature-title {
+    font-size: 1.05rem;
+  }
+
+  .api-requirements-grid,
+  .api-categories-grid {
+    grid-template-columns: 100% !important;
+  }
+
+  .api-requirements-grid {
+    gap: 20px !important;
+  }
+
+  .api-categories-grid {
+    gap: 10px !important;
+  }
+
+  .api-categories-box {
+    margin-top: 14px !important;
+    padding: 20px 18px !important;
+  }
+
+  .api-rule-card,
+  .call-card {
+    padding: 22px 18px;
+  }
+
+  .call-card {
+    gap: 10px;
+  }
+
+  .api-alert-info {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .api-oficial-page .section > .container > div > h2 {
+    font-size: 1.6rem !important;
+  }
+}
+
+/* Celular deitado e tablet pequeno: aproveita a largura com duas colunas */
+@media (min-width: 600px) and (max-width: 768px) {
+  .services-grid-wrapper,
+  .pricing-grid-four {
+    grid-template-columns: 1fr 1fr;
+  }
+}

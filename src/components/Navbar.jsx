@@ -35,6 +35,12 @@ export default function Navbar({ onNavigate }) {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Trava a rolagem da página enquanto o menu do celular está aberto
+  useEffect(() => {
+    document.body.style.overflow = mobileMenuOpen ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [mobileMenuOpen]);
+
   const handleNavClick = (sectionId) => {
     setMobileMenuOpen(false);
     setActiveLink(sectionId);
@@ -123,7 +129,12 @@ export default function Navbar({ onNavigate }) {
         </div>
 
         {/* Mobile Toggle Button */}
-        <button className="mobile-toggle-btn" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+        <button
+          className="mobile-toggle-btn"
+          aria-label={mobileMenuOpen ? 'Fechar menu' : 'Abrir menu'}
+          aria-expanded={mobileMenuOpen}
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+        >
           {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
         </button>
       </div>

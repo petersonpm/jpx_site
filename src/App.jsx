@@ -38,6 +38,7 @@ import {
 } from 'lucide-react';
 import './App.css';
 import './components/PlansSection.css';
+import './mobile.css';
 
 export default function App() {
   const currentYear = new Date().getFullYear();
@@ -111,7 +112,7 @@ export default function App() {
                 <span style={{ color: '#666', fontSize: '0.8rem', textTransform: 'uppercase', letterSpacing: '1px', display: 'block', marginBottom: '10px' }}>
                   Canais Suportados
                 </span>
-                <div style={{ display: 'flex', gap: '15px', color: '#b2b896' }}>
+                <div className="hero-channels" style={{ display: 'flex', gap: '15px', color: '#b2b896' }}>
                   <div title="WhatsApp" style={{ display: 'flex', alignItems: 'center', gap: '5px' }}>
                     <MessageSquare size={18} style={{ color: '#25d366' }} />
                     <span style={{ fontSize: '0.8rem', color: 'var(--color-dark-muted)' }}>WhatsApp</span>

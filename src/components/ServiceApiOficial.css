@@ -52,6 +52,10 @@
   color: var(--color-light);
 }
 
+.api-hero-title .text-highlight {
+  color: var(--color-primary);
+}
+
 .api-hero-desc {
   font-size: 1.1rem;
   color: #b2b896;

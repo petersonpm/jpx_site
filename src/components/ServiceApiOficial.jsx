@@ -273,7 +273,7 @@ export default function ServiceApiOficial({ onBack }) {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '30px', maxWidth: '900px', margin: '0 auto' }}>
+          <div className="api-requirements-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '30px', maxWidth: '900px', margin: '0 auto' }}>
             <div style={{ display: 'flex', gap: '12px' }}>
               <CheckCircle2 size={20} style={{ color: 'var(--color-primary-dark)', flexShrink: 0, marginTop: '3px' }} />
               <div>
@@ -327,11 +327,11 @@ export default function ServiceApiOficial({ onBack }) {
                 <Timer size={22} /> Sessão Reativa
               </div>
               <p className="api-rule-desc">
-                Iniciada quando o **cliente manda a primeira mensagem** para a sua empresa.
+                Iniciada quando o <strong>cliente manda a primeira mensagem</strong> para a sua empresa.
               </p>
               <ul style={{ fontSize: '0.85rem', color: '#555', paddingLeft: '20px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                <li>🟢 **Custo Zero**: Responda livremente sem tarifas por mensagem.</li>
-                <li>🕐 **Janela de 24 horas**: A gratuidade dura 24 horas a partir da última mensagem enviada pelo cliente.</li>
+                <li>🟢 <strong>Custo Zero</strong>: Responda livremente sem tarifas por mensagem.</li>
+                <li>🕐 <strong>Janela de 24 horas</strong>: A gratuidade dura 24 horas a partir da última mensagem enviada pelo cliente.</li>
               </ul>
             </div>
 
@@ -341,21 +341,21 @@ export default function ServiceApiOficial({ onBack }) {
                 <Send size={22} /> Sessão Ativa
               </div>
               <p className="api-rule-desc">
-                Iniciada quando a **empresa entra em contato** ou responde após a janela de 24 horas.
+                Iniciada quando a <strong>empresa entra em contato</strong> ou responde após a janela de 24 horas.
               </p>
               <ul style={{ fontSize: '0.85rem', color: '#555', paddingLeft: '20px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                <li>📋 **Templates Aprovados**: Obrigatório enviar modelos pré-aprovados pela Meta.</li>
-                <li>💵 **Cobrança por Conversa**: Tarifa cobrada por envio, tabelada diretamente pela Meta.</li>
+                <li>📋 <strong>Templates Aprovados</strong>: Obrigatório enviar modelos pré-aprovados pela Meta.</li>
+                <li>💵 <strong>Cobrança por Conversa</strong>: Tarifa cobrada por envio, tabelada diretamente pela Meta.</li>
               </ul>
             </div>
           </div>
 
           {/* Categories of active sessions */}
-          <div style={{ marginTop: '40px', backgroundColor: '#ffffff', borderRadius: '12px', padding: '30px', border: '1px solid rgba(33, 38, 5, 0.08)' }}>
+          <div className="api-categories-box" style={{ marginTop: '40px', backgroundColor: '#ffffff', borderRadius: '12px', padding: '30px', border: '1px solid rgba(33, 38, 5, 0.08)' }}>
             <h4 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.1rem', marginBottom: '15px', color: 'var(--color-dark)' }}>
               Categorias de Mensagens Ativas (Meta Templates)
             </h4>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '20px' }}>
+            <div className="api-categories-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '20px' }}>
               <div style={{ backgroundColor: 'var(--color-bg-light)', padding: '15px', borderRadius: '8px' }}>
                 <strong style={{ fontSize: '0.9rem', display: 'block', marginBottom: '5px' }}>📢 Marketing</strong>
                 <span style={{ fontSize: '0.8rem', color: '#666' }}>Promoções, ofertas, novidades e cupons para reengajamento de leads.</span>
@@ -427,7 +427,7 @@ export default function ServiceApiOficial({ onBack }) {
           <div className="api-alert-info">
             <Info size={24} className="api-alert-icon" />
             <div className="api-alert-text">
-              <strong>Atenção</strong>: O módulo de ligações está em versão de testes e, neste momento, a funcionalidade é exclusiva para números conectados à **API Oficial**. As cobranças pelas ligações realizadas são debitadas diretamente no cartão de crédito que você cadastrou no seu Gerenciador de Negócios da Meta.
+              <strong>Atenção</strong>: O módulo de ligações está em versão de testes e, neste momento, a funcionalidade é exclusiva para números conectados à <strong>API Oficial</strong>. As cobranças pelas ligações realizadas são debitadas diretamente no cartão de crédito que você cadastrou no seu Gerenciador de Negócios da Meta.
             </div>
           </div>
         </div>
@@ -442,7 +442,7 @@ export default function ServiceApiOficial({ onBack }) {
               Sua empresa livre de amadorismo e burocracia
             </h2>
             <p style={{ color: '#b2b896', fontSize: '1rem', lineHeight: '1.7' }}>
-              A equipe da **JPX Soluções** ajuda a sua empresa em todo o processo burocrático e técnico: 
+              A equipe da <strong>JPX Soluções</strong> ajuda a sua empresa em todo o processo burocrático e técnico: 
               verificação da conta comercial (BM), migração do número de telefone e configuração completa do chatbot oficial.
             </p>
             <a 
