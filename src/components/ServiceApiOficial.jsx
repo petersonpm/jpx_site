@@ -98,7 +98,7 @@ export default function ServiceApiOficial({ onBack }) {
 
               <div className="hero-actions" style={{ marginTop: '10px' }}>
                 <a 
-                  href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20agendar%20uma%20demonstração%20da%20API%20Oficial%20da%20Meta!"
+                  href="https://wa.me/5592993744592?text=Olá,%20gostaria%20de%20agendar%20uma%20demonstração%20da%20API%20Oficial%20da%20Meta!"
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="btn btn-primary pulse-glow"
@@ -446,7 +446,7 @@ export default function ServiceApiOficial({ onBack }) {
               verificação da conta comercial (BM), migração do número de telefone e configuração completa do chatbot oficial.
             </p>
             <a 
-              href="https://wa.me/5592992744592?text=Olá!%20Gostaria%20de%20ajuda%20para%20configurar%20a%20API%20Oficial%20da%20Meta%20no%20meu%20número." 
+              href="https://wa.me/5592993744592?text=Olá!%20Gostaria%20de%20ajuda%20para%20configurar%20a%20API%20Oficial%20da%20Meta%20no%20meu%20número." 
               target="_blank" 
               rel="noopener noreferrer" 
               className="btn btn-primary pulse-glow"

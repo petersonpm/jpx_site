@@ -112,7 +112,7 @@ export default function Navbar({ onNavigate }) {
             Área do Cliente
           </button>
           <a 
-            href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20a%20plataforma%20JPX%20Soluções!" 
+            href="https://wa.me/5592993744592?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20a%20plataforma%20JPX%20Soluções!" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="btn btn-primary btn-sm"
@@ -190,7 +190,7 @@ export default function Navbar({ onNavigate }) {
             Área do Cliente
           </button>
           <a 
-            href="https://wa.me/5592992744592?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20a%20plataforma%20JPX%20Soluções!" 
+            href="https://wa.me/5592993744592?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20a%20plataforma%20JPX%20Soluções!" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="btn btn-primary"
